@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayesh Kotkar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Jayesh Kotkar</div>
+            <button class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Sidebar (off-canvas) -->
+    <div class="sidebar" id="sidebar" aria-hidden="true">
+        <div class="side-header">
+            <div class="side-logo">Jayesh Kotkar</div>
+            <button class="close-btn" id="closeSidebar" aria-label="Close menu">&times;</button>
+        </div>
+        <nav>
+            <a href="#about" class="side-link">About</a>
+            <a href="#skills" class="side-link">Skills</a>
+            <a href="#certifications" class="side-link">Certifications</a>
+            <a href="#projects" class="side-link">Projects</a>
+            <a href="#education" class="side-link">Education</a>
+            <a href="#contact" class="side-link">Contact</a>
+        </nav>
+    </div>
+    <div class="overlay" id="overlay" hidden></div>
+    <section class="hero" id="about">
+        <div class="hero-content">
+            <img src="Jayesh Photo.jpg" alt="Jayesh Kotkar" class="profile-photo">
+            <p class="greeting">Hi, I'm</p>
+            <h1>Jayesh Kotkar</h1>
+            <h2>Full Stack Developer</h2>
+            <p>Motivated aspiring developer with strong problem-solving skills, seeking a role as a front-end or back-end developer. Passionate about building efficient, user-friendly web applications and eager to contribute to a collaborative development environment.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn">Contact Me</a>
+                <a href="#" class="btn" download>Download Resume</a>
+                <a href="https://www.linkedin.com/in/jayesh-kotkar/" target="_blank" class="icon-link"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" class="icon"></a>
+                <a href="https://github.com/Jayeshkotkar" target="_blank" class="icon-link"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="icon"></a>
+            </div>
+        </div>
+    </section>
+    <section class="skills" id="skills">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <div class="skill-card">Java</div>
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React.js</div>
+            <div class="skill-card">Node.js</div>
+            <div class="skill-card">Express.js</div>
+            <div class="skill-card">MongoDB</div>
+            <div class="skill-card">SQL</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">Bootstrap</div>
+            <div class="skill-card">Linux</div>
+            <div class="skill-card">Windows</div>
+            <div class="skill-card">Git</div>
+            <div class="skill-card">GitHub</div>
+            <div class="skill-card">DBMS</div>
+            <div class="skill-card">DSA</div>
+        </div>
+    </section>
+    <section class="certifications" id="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Full Stack Developer Certification - <a href="https://www.linkedin.com/posts/jayesh-kotkar_fullstack-webdevelopment-frontend-activity-7346637021701943296-lGZs?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEI38u0BV9Tera7ZVI_MMY9B_HLXKLSjwjg" target="_blank">View Certificate</a></li>
+            <li>Participated in Coding Competition - <a href="https://www.linkedin.com/posts/jayesh-kotkar_participate-in-coding-compitition-activity-7123159398427836416-hcyy?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEI38u0BV9Tera7ZVI_MMY9B_HLXKLSjwjg" target="_blank">View Certificate</a></li>
+        </ul>
+    </section>
+    <section class="projects" id="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <div class="project-card">
+                <h3>Food Delivery Project</h3>
+                <p>Full‑stack MERN food delivery app with dual React frontends (customer/admin) and an Express/MongoDB API supporting JWT auth, cart/orders, image uploads, and Stripe payments.</p>
+                <a href="fooddelivery.html" class="project-link" target="_blank">View Details</a>
+            </div>
+            <div class="project-card">
+                <h3>WanderStay (Airbnb) Website</h3>
+                <p>Node/Express + MongoDB app for listings, bookings, search, and reviews.</p>
+                <a href="wanderstay.html" class="project-link" target="_blank">View Details</a>
+            </div>
+            <div class="project-card">
+                <h3>Smart Note Web App</h3>
+                <p>React note app to create, view, edit, and delete notes with smooth UX.</p>
+                <a href="smartnote.html" class="project-link" target="_blank">View Details</a>
+            </div>
+            <div class="project-card">
+                <h3>Weather Forecast Web App</h3>
+                <p>React app that shows real-time weather by city using a Weather API.</p>
+                <a href="weather.html" class="project-link" target="_blank">View Details</a>
+            </div>
+        </div>
+    </section>
+    <section class="education" id="education">
+        <h2>Education</h2>
+        <div class="education-list">
+            <div class="education-card">
+                <h3>G.H Raisoni College of Engineering, Pune</h3>
+                <p>Master of Computer Applications (FY MCA) | CGPA : 8.62</p>
+                <span>Sep 2024 – Present</span>
+            </div>
+            <div class="education-card">
+                <h3>R.B. Narayanrao Borawake College, Shrirampur</h3>
+                <p>B.Sc. Computer Science | CGPA : 8.06</p>
+                <span>Sep 2021 – Apr 2024</span>
+            </div>
+            <div class="education-card">
+                <h3>Shri Keshav Govind Jr. College, Belapur</h3>
+                <p>12th HSC (Science) | PERC : 75%</p>
+                <span>Jully 2020 – Apr 2021</span>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <h2>Contact</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <div class="contact-info">
+            <a href="mailto:jayeshkotkar01@gmail.com">jayeshkotkar01@gmail.com</a>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/jayesh-kotkar/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" class="icon"></a>
+                <a href="https://github.com/Jayeshkotkar" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="icon"></a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Jayesh Kotkar. All rights reserved.</p>
+    </footer>
+<script>
+  (function() {
+    const sidebar = document.getElementById('sidebar');
+    const hamburger = document.getElementById('hamburger');
+    const closeBtn = document.getElementById('closeSidebar');
+    const overlay = document.getElementById('overlay');
+    const body = document.body;
+    const links = sidebar.querySelectorAll('a');
+
+    function openSidebar() {
+      sidebar.classList.add('open');
+      overlay.classList.add('show');
+      overlay.removeAttribute('hidden');
+      body.classList.add('noscroll');
+      hamburger.setAttribute('aria-expanded', 'true');
+      sidebar.setAttribute('aria-hidden', 'false');
+    }
+    function closeSidebar() {
+      sidebar.classList.remove('open');
+      overlay.classList.remove('show');
+      overlay.setAttribute('hidden', '');
+      body.classList.remove('noscroll');
+      hamburger.setAttribute('aria-expanded', 'false');
+      sidebar.setAttribute('aria-hidden', 'true');
+    }
+
+    hamburger && hamburger.addEventListener('click', openSidebar);
+    closeBtn && closeBtn.addEventListener('click', closeSidebar);
+    overlay && overlay.addEventListener('click', closeSidebar);
+    links.forEach(a => a.addEventListener('click', closeSidebar));
+    window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSidebar(); });
+  })();
+</script>
+</body>
+</html>
